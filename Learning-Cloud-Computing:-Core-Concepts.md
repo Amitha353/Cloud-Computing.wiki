@@ -34,4 +34,15 @@
 2. Public cloud
 3. Hybrid cloud
 
+---------------------------------------------------------------
+### Types of clouds
+1. Private [More Secure]
+ - You own the hardware that the cloud runs on.
+ - Run the cloud on premises.
+2. Public [Elastic scaling]
+ - You are leveraging cloud services over the open internet using the hardware and software that you don't own.
+ - Capital expense can be avoided.
+3. Hybrid [Seamless]
+ - Use both public and private cloud allowing you to run workloads on either cloud deployment models and having them work seamlessly together.
 
+---------------------------------------------------------------
