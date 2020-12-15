@@ -46,3 +46,23 @@
  - Use both public and private cloud allowing you to run workloads on either cloud deployment models and having them work seamlessly together.
 
 ---------------------------------------------------------------
+### 3 Cloud Types
+1. SaaS
+ - Finished application that you rent and customise.
+ - Replaces traditional enterprise applications, such as customer relationship management and enterprise resource planning.
+ - Web browser.
+ - Provides cheaper ways to consume enterprises applications such as CRM and ERP.
+ - Salesforce
+
+2. IaaS
+ - Deployment platform that abstracts the infrastructure.
+ - Data Centers - including storage and compute services.
+ - Provides cheaper platform for applications and data since the hardware and software is shared between known and unknown users.
+ - Amazon Web Services.
+
+3. PaaS
+ - Deployment platform that abstracts the infrastructure.
+ - It is a cloud version of application development, deployment and hosting of applications.
+ - Cheaper ways to build web-based systems that force standard.
+ - Google
+---------------------------------------------------------------
