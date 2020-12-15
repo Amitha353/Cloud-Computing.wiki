@@ -85,6 +85,15 @@ iv. Business Benefits/ROI
 -------------------------------------------------
 ### Migration Planning
 
+#### Working with On-Premises Applications:
+1. Replace 
+2. Reuse
+3. Refactor
+4. Replatform
+5. Rehost
+6. Retain
+7. Retire
+
 -------------------------------------------------
 ### Select a cloud Provider
 
