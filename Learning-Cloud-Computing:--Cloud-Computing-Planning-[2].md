@@ -75,12 +75,12 @@ ii. Future State Architecture
 iii. TCO Model
 iv. Business Benefits/ROI
 
-#### Top 5 TCO.ROI Overlooked Areas
+#### Top 5 TCO/ROI Overlooked Areas
 1. Value of agility
 2. Costs of retire selected applications, infrastructure, or data centers.
 3. Changes required to maintain service levels.
 4. Software costs
-5.Organizational transformation costs.
+5. Organizational transformation costs.
 
 -------------------------------------------------
 ### Migration Planning
