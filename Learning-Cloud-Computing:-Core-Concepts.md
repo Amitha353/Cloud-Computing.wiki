@@ -93,4 +93,35 @@
 * Flexibility to leverage the deployment model.
 
 ---------------------------------------------------------------
+### SaaS Cloud
+- Save on expensive CRM (customer relationship management) and ERP (enterprise resource planning) software.
+
+* A third-party provider hosts application software on behalf of the end user. Applications that are delivered through web browser or websites that provide the same value as traditional applications such as enterprise resource planning and customer relationship management even productivity applications such as Microsoft Word and Microsoft Office.
+
+#### Why SaaS Cloud?
+1. No need to spend a large amount of cash on software and hardware.
+2. Unlimited scalability for growing enterprises.
+3. Continuous automatic updates.
+4. Supports both desktop and mobile computing.
+---------------------------------------------------------------
+### PaaS Clouds
+- Reduce application development and deployment costs.
+- PaaS cloud provides a platform allowing users to develop, run, and manage applications without the complexity of building and maintaining the infrastructure themselves.
+- PaaS Speed - No maintenance and debugging your platform.
+
+#### Why PaaS Clouds?
+1. Provides complete development, testing, and deployment platforms.
+2. Reduces the complexity of development and testing by placing the developer in a limited environment.
+3. Supported by most IaaS cloud providers, including Amazon Web Services, Google and Microsoft.
+---------------------------------------------------------------
+### IaaS case study
+* Launch an Amazon EC2 instance.
+* Configure your instance.
+* Connect to your instance.
+
+1. AWS Management Console -> Launch Instance (reserving resources on the AWS IaaS cloud - compute instance or a compute virtual server). 
+ - Not a physical machine instance rather a logical one.
+2. Choose the type of machine image to leverage. [Linux instance]
+* Review and Launch
+---------------------------------------------------------------
 
