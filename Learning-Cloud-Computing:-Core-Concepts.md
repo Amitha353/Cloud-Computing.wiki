@@ -66,3 +66,31 @@
  - Cheaper ways to build web-based systems that force standard.
  - Google
 ---------------------------------------------------------------
+### IaaS Clouds
+- IaaS clouds are the fastest-growing types of clouds in the market today.
+- In an IaaS model, a third-party provider hosts hardware, software, servers, storage, and other infrastructure components on behalf of the end user.
+- Similar to a time sharing service.
+- Infrastructure services can be used to host applications or data.
+- Avoid buying hardware and software.
+- Spending is shifted from capex, or capital expenditures to opex, or operational expenditures.
+- When leveraging infeastruture as a service cloud, you only pay for services that you use.
+- IaaS provide <b>Elastic Scaling</b> (IaaS clouds can scale up or scale back based on the needs of the application workloads).
+
+#### Why IaaS?
+* Infrastructure services found in traditional data center.
+* Application and data hosting for existing enterprise workloads.
+* Fastest growing type of cloud.
+* Private, public or hybrid cloud deployment.
+
+#### Examples
+1. Amazon Web Services
+2. Microsoft Azure
+3. Google Cloud Platform
+
+#### IaaS Value
+* Shifting risk to an IaaS public cloud provider.
+* Relying on public infrastructure as a service cloud providers to take care of hardware and software as well as make the initial investment.
+* Flexibility to leverage the deployment model.
+
+---------------------------------------------------------------
+
